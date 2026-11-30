@@ -1,0 +1,34 @@
+.Box1{
+    background-color:#F5F2EA;
+    color: #000000;
+    border-radius: 24px;
+    padding: 28px;
+    width: 1200px;
+    
+}
+.Box2{
+    background-color: #181818;
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 28px;
+
+}
+.Box3{
+    background-color:#F5F2EA;
+    color: #000000;
+    border-radius: 24px;
+    padding: 28px;
+
+}
+.Box4{
+    background-color: #D8FF45;
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 28px;
+}
+.Box5{
+    background-color: #6758F5;
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 28px;
+}
